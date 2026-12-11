@@ -1,0 +1,35 @@
+{
+  "budget_percent": 75,
+  "min_section_percent": 50,
+  "cases": [
+    {
+      "note": "lamp.md",
+      "sha256": "4229ba8e5a3772854141e1d0d1783eec1a4b20d5a92804da5b4c766c82dc2c7c",
+      "url": "https://example.org/studio/lamp",
+      "id": "depth_time",
+      "heading": "Timing",
+      "expect_mode": "section",
+      "evidence": {
+        "median": [
+          "1.25 ms"
+        ],
+        "scope": [
+          "pass only"
+        ]
+      }
+    },
+    {
+      "note": "lamp.md",
+      "sha256": "4229ba8e5a3772854141e1d0d1783eec1a4b20d5a92804da5b4c766c82dc2c7c",
+      "url": "https://example.org/studio/lamp",
+      "id": "known_fallback",
+      "heading": "Methodology",
+      "expect_mode": "full_fallback",
+      "evidence": {
+        "not_total": [
+          "No claim is made about total frame time"
+        ]
+      }
+    }
+  ]
+}
